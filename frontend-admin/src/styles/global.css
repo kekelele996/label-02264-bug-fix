@@ -1,0 +1,111 @@
+@import './tokens.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--color-text-link);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-default);
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* Element Plus 主题覆盖 - 与前台一致 */
+:root {
+  --el-color-primary: #D4726A;
+  --el-color-primary-light-3: #E09B95;
+  --el-color-primary-light-5: #E9B8B4;
+  --el-color-primary-light-7: #F0CBC7;
+  --el-color-primary-dark-2: #B85A53;
+  --el-color-success: #5B8C5A;
+  --el-color-warning: #E8A87C;
+  --el-color-danger: #DC4446;
+  --el-color-info: #6B9BD2;
+  --el-font-family: "Noto Sans SC", sans-serif;
+  --el-bg-color: #FBF7F4;
+  --el-border-color: #E7E5E4;
+  --el-border-radius-base: 8px;
+}
+
+.el-button--primary {
+  background-color: var(--color-primary-dark) !important;
+  border-color: var(--color-primary-dark) !important;
+  color: #fff !important;
+  font-weight: var(--font-semibold) !important;
+  font-size: var(--text-base) !important;
+  transition: all var(--duration-normal) var(--ease-default);
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: #9A433D !important;
+  border-color: #9A433D !important;
+  color: #fff !important;
+  box-shadow: var(--shadow-primary);
+}
+
+.el-button--primary.is-link {
+  color: var(--color-primary-dark) !important;
+  font-weight: var(--font-semibold) !important;
+}
+
+.el-button--primary.is-link:hover {
+  color: var(--color-primary-darker) !important;
+}
+
+.el-input__wrapper {
+  border-radius: var(--radius-md) !important;
+  transition: box-shadow var(--duration-fast) var(--ease-default) !important;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--color-primary-lighter) inset !important;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--color-primary) inset !important;
+}
+
+.el-table {
+  --el-table-border-color: var(--color-border-light) !important;
+  --el-table-header-bg-color: var(--color-bg-sunken) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-neutral-300);
+  border-radius: var(--radius-full);
+}
+
+::selection {
+  background-color: rgba(212, 114, 106, 0.2);
+  color: var(--color-text-primary);
+}

@@ -1,0 +1,83 @@
+:root {
+  --color-primary: #D4726A;
+  --color-primary-light: #E09B95;
+  --color-primary-lighter: #F0CBC7;
+  --color-primary-dark: #B85A53;
+  --color-primary-darker: #9A433D;
+
+  --color-secondary: #5B8C5A;
+  --color-secondary-light: #7DAE7C;
+  --color-secondary-dark: #467046;
+
+  --color-accent: #E8A87C;
+  --color-accent-light: #F0C4A4;
+
+  --color-neutral-50: #FAFAF9;
+  --color-neutral-100: #F5F5F4;
+  --color-neutral-200: #E7E5E4;
+  --color-neutral-300: #D6D3D1;
+  --color-neutral-400: #A8A29E;
+  --color-neutral-500: #78716C;
+  --color-neutral-600: #57534E;
+  --color-neutral-700: #44403C;
+  --color-neutral-800: #292524;
+  --color-neutral-900: #1C1917;
+
+  --color-bg: #FBF7F4;
+  --color-bg-elevated: #FFFFFF;
+  --color-bg-sunken: #F5EFE9;
+
+  --color-text-primary: #292524;
+  --color-text-secondary: #57534E;
+  --color-text-tertiary: #78716C;
+  --color-text-disabled: #A8A29E;
+  --color-text-link: #D4726A;
+
+  --color-border: #E7E5E4;
+  --color-border-light: #F5F5F4;
+
+  --font-heading: "Playfair Display", "Noto Serif SC", serif;
+  --font-body: "Noto Sans SC", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.06), 0 4px 6px rgba(0, 0, 0, 0.04);
+  --shadow-primary: 0 4px 14px rgba(212, 114, 106, 0.15);
+
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+  --sidebar-width: 220px;
+  --header-height: 56px;
+}
